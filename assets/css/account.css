@@ -1,0 +1,198 @@
+.options-wrapper {
+  height: 200px;
+}
+
+.user-info-container {
+  flex-direction: column;
+}
+
+.account-info {
+  flex-direction: row;
+}
+
+.confirm-layout {
+  width: 100%;
+  max-width: 800px;
+  border: 1px solid var(--first-color-one);
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 100px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.section {
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 300px;
+}
+
+.payment,
+.address {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--first-color-one);
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.product img {
+  width: 100px;
+  height: auto;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 10px;
+  width: 600px;
+}
+
+.address {
+  max-height: 150px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding-right: 5px;
+}
+
+.address p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px;
+  border-bottom: 1px solid #ccc;
+  white-space: nowrap;
+}
+
+.address input[type="checkbox"] {
+  margin-left: 10px;
+}
+
+.account-button{
+    margin-top: 0;
+    margin-right:20px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 10px;
+  border: 1px solid var(--first-color-one);
+  background: none;
+  cursor: pointer;
+}
+
+.disabled-link {
+  pointer-events: none;
+  opacity: 0.5;
+  cursor: default;
+}
+
+.custom-radio input {
+  display: none;
+}
+
+.custom-radio {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 10px 0;
+  padding: 10px;
+  height: 50px;
+  border-radius: 8px;
+  transition: background 0.3s ease-in-out;
+}
+
+.custom-radio:hover {
+  background: var(--first-color);
+}
+
+.radio-mark {
+  width: 20px;
+  min-width: 20px;
+  height: 20px;
+  min-height: 20px;
+  border: 2px solid var(--eighth-color);
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  margin-right: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.custom-radio input:checked + .radio-mark {
+  background-color: var(--eighth-color);
+  border-color: var(--eighth-color);
+}
+
+.custom-radio input:checked + .radio-mark::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: var(--first-color);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.address-option{
+  background: #dfdede;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+@media (max-width: 669px) {
+  .product,
+  .payment,
+  .address {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .radio-mark {
+    width: 10px;
+    height: 10px;
+    border: 2px solid var(--eighth-color);
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    margin-right: 10px;
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+@media screen and (min-width: 270px) and (max-width: 490px) {
+  .account-info {
+    flex-direction: column;
+  }
+}

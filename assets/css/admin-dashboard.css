@@ -1,0 +1,14 @@
+.dashboard {
+  width: 100%;
+  padding: 50px;
+}
+
+.dashboard .option-list {
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.option-list li{
+    width: auto;
+}

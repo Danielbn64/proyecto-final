@@ -1,0 +1,21 @@
+.credit-card {
+  display: flex;
+  flex-direction: row;
+  height: 100px;
+  width: 98%;
+  border: solid 1px var(--first-color-one);
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.payment-option-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 220px;
+}
+
+.payment-method-image {
+  width: 100%;
+}

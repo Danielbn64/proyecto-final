@@ -1,0 +1,91 @@
+.table{
+  width: 900px
+}
+
+.options-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.options-container {
+  display: flex;
+  width: 600px;
+}
+
+.delete-cart {
+  align-self: left;
+}
+
+.button-cart {
+  width: 70px;
+  margin: 0px auto;
+  text-align: center;
+}
+
+.total-cart {
+  align-self: right;
+}
+
+.invoice-link {
+  margin-top: 30px;
+}
+
+@media screen and (min-width: 810px) and (max-width: 990px) {
+  .table{
+    width: 700px
+  }
+
+  .options-container {
+    display: flex;
+    width: 600px;
+    margin-bottom: 700px;
+    margin-top: 0px;
+  }
+
+  .adjust-size {
+    width: 60px;
+    margin: 10px;
+  }
+}
+
+@media screen and (min-width: 200px) and (max-width: 810px) {
+  .table{
+    width: 100vw
+  }
+
+  .options-container {
+    display: flex;
+    width: 500px;
+    margin-bottom: 500px;
+  }
+
+  .adjust-size {
+    width: 50px;
+    margin: 10px;
+    height: 15px;
+  }
+
+  .options-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 60%;
+    margin-top: 0px;
+  }
+
+  .options-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 0px;
+  }
+
+  .total-cart{
+    font-size: 12px;
+    margin-left: 10px;
+  }
+}
